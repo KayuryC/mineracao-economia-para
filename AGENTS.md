@@ -8,7 +8,7 @@ O PO aprova escolhas científicas, decisões estratégicas, revisões metodológ
 
 ## Compromissos acadêmicos
 
-Delimite a pergunta no espaço e no tempo. Registre ao menos três hipóteses testáveis antes da exploração. Integre pelo menos dois datasets públicos de fontes distintas. Construa um pipeline Bronze, Silver e Gold reexecutável do zero. Documente a bibliografia, as fontes, o dicionário da Gold, a relação entre tabelas e hipóteses, a apresentação dos dados e as decisões operacionais. Entregue o documento de pesquisa, o pipeline, a Gold documentada e o registro de decisões. Consulte a [matriz acadêmica](docs/requirements/academic_requirements.md).
+Delimite a pergunta no espaço e no tempo. Registre uma única pergunta e exatamente três hipóteses científicas testáveis antes da exploração. Prefira dois datasets públicos de fontes distintas. Considere um terceiro apenas mediante necessidade científica comprovada. Ultrapassar três exige autorização expressa do PO. Priorize uma tabela Gold integrada principal. Construa um pipeline Bronze, Silver e Gold reexecutável do zero. Documente a bibliografia, as fontes, o dicionário da Gold, a relação entre tabelas e hipóteses, a apresentação dos dados e as decisões operacionais. Entregue o documento de pesquisa, o pipeline, a Gold documentada e o registro de decisões. Consulte a [matriz acadêmica](docs/requirements/academic_requirements.md).
 
 Há uma divergência no enunciado sobre a apresentação da Gold e a exclusão de dashboards, testes estatísticos e modelos. Até o esclarecimento formal com o professor, planeje apenas a apresentação descritiva por notebook. Permanecem fora do trabalho autorizado testes estatísticos das hipóteses, Machine Learning, conclusões causais e dashboards definitivos.
 
@@ -27,6 +27,16 @@ Há uma divergência no enunciado sobre a apresentação da Gold e a exclusão d
 - Preserve evidências de falhas reais. Dados sintéticos identificados podem servir a testes isolados. Nunca os use para ocultar problemas nos dados.
 - Priorize execução local e ambiente virtual. A stack prevista inclui Python, Pandas, DuckDB, Parquet/PyArrow, Pandera, Requests, Pytest, Ruff, Jupyter e Plotly. Streamlit depende de aprovação. Use Git, GitHub e GitHub Actions. Justifique mudanças de stack ao PO.
 - Mantenha segredos, ambientes, dados coletados, produtos locais e logs fora do Git. Revise os metadados antes de versioná-los.
+
+## Simplicidade acadêmica e autoria
+
+Os estudantes de graduação devem conseguir explicar cada etapa, da definição da variável à interpretação da Gold. Escolha a solução mais simples que preserve a qualidade científica. Reutilize os componentes funcionais da fundação conforme a necessidade. Justifique qualquer tecnologia adicional com um problema concreto. Evite dependências, abstrações, padrões arquiteturais, módulos e documentos redundantes.
+
+Escreva em linguagem natural, objetiva e tecnicamente precisa. Use comentários para esclarecer decisões, regras de negócio ou comportamentos não triviais. Elimine comentários óbvios, mensagens genéricas, textos promocionais, emojis e placeholders que perderam sua função. Registre o uso de inteligência artificial de acordo com as exigências da disciplina. Preserve a autoria real, as evidências e o histórico de desenvolvimento.
+
+## Versionamento e publicação
+
+Separe mudanças independentes em commits pequenos e coerentes com Conventional Commits. Revise o diff de cada commit, inclusive arquivos novos. Preserve a sequência real do trabalho. Mantenha temporários, ambientes virtuais, credenciais e datasets volumosos fora do Git. Execute as validações antes da publicação. Ao finalizar uma missão autorizada para publicação, faça push não destrutivo ao repositório oficial, confira a sincronização e o estado limpo da árvore de trabalho.
 
 ## Hipóteses operacionais
 
