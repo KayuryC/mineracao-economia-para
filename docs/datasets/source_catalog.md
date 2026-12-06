@@ -1,28 +1,37 @@
-# Fontes prioritárias do desenho de pesquisa
+# Catálogo de fontes e parecer de seleção
 
-A proposta usa dois datasets públicos produzidos por órgãos distintos. A consulta documental de 06/12/2026 verificou a cobertura anunciada, o significado das medidas e suas unidades. A seleção definitiva e a completude das observações aguardam a Missão 02.
+A pesquisa utiliza exatamente dois datasets públicos de órgãos distintos, avaliados tecnicamente na Missão 02 em **6 de dezembro de 2026** a partir dos arquivos reais obtidos diretamente nos endereços oficiais.
 
-## ANM — Arrecadação da CFEM
+## Parecer de seleção (Missão 02)
 
-No Sistema Arrecadação, o recurso indicado é `CFEM_Arrecadacao_2017_2021.csv`. A partição inclui no nome os quatro anos propostos. O CSV geral e essa partição são publicações sobrepostas da arrecadação. Usar apenas a partição para o recorte. Distribuição descreve repasses a beneficiários e autuação descreve cobranças fiscalizatórias. Somar essas modalidades à arrecadação mudaria o significado da variável. [Portal da ANM](https://www.gov.br/anm/pt-br/acesso-a-informacao/dados-abertos/bases-de-dados) · [Catálogo federal](https://dados.gov.br/dados/conjuntos-dados/sistema-arrecadacao) · [Diretório oficial de arquivos](https://dadosabertos.anm.gov.br/CFEM/)
+As duas fontes prioritárias cumprem todos os critérios acadêmicos e técnicos para responder à pergunta de pesquisa sobre o Pará entre 2018 e 2021:
 
-O dicionário define `UF` e `Município` pelo local de extração da substância. `Ano` e `Mês` referem-se ao recolhimento. `ValorRecolhido` está em reais. A proposta usa a soma anual dessa medida após validar a unidade de registro. O número do processo e seu ano de abertura têm outra finalidade. O dicionário consultado não identifica um código IBGE na arrecadação. A presença de identificadores no leiaute efetivamente distribuído será verificada na próxima missão. [Dicionário de dados da CFEM, seção de arrecadação](https://app.anm.gov.br/dadosabertos/arrecadacao/Dicion%C3%A1rio%20de%20Dados%20-%20CFEM.pdf)
+1. **ANM — Arrecadação da CFEM (`CFEM_Arrecadacao_2017_2021.csv`)**: [Ficha técnica completa](anm_cfem.md)
+2. **IBGE — PIB dos Municípios (`base_de_dados_2010_2021_txt.zip`)**: [Ficha técnica completa](ibge_pib_municipios.md)
 
-## IBGE — Produto Interno Bruto dos Municípios
+**Recomendação ao PO:** aprovar a seleção definitiva dessas duas fontes para implementação da camada Bronze na Missão 03. Não há necessidade científica de uma terceira fonte.
 
-Na edição de 2021, o arquivo `base_de_dados_2010_2021_txt.zip` reúne o período proposto. O PDF `layout_da_base_de_dados_2010_2021_em_formato_txt.pdf`, distribuído no próprio ZIP, documenta as posições, os tipos e as unidades. A consulta se limitou ao leiaute, que pode ser lido separadamente da tabela de observações. Ele identifica o ano, a UF, o código municipal de sete dígitos, o nome do município e as quatro medidas econômicas abaixo. [Publicação do IBGE](https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html?edicao=38672) · [Índice da edição de 2021](https://ftp.ibge.gov.br/Pib_Municipios/2021/base/)
+## Resumo comparativo verificado
 
-| Medida publicada | Unidade original | Significado |
+| Critério | ANM — CFEM Arrecadação | IBGE — PIB dos Municípios |
 |---|---|---|
-| PIB municipal | Mil reais, a preços correntes | Valor adicionado por todas as atividades, acrescido dos impostos líquidos de subsídios sobre produtos. |
-| PIB per capita | Reais por habitante, a preços correntes | PIB dividido pela população residente estimada utilizada pelo IBGE na edição. |
-| VAB da indústria | Mil reais, a preços correntes | Valor gerado pelas atividades industriais após descontar o consumo intermediário. |
-| VAB total | Mil reais, a preços correntes | Soma do valor adicionado das atividades do município. Denominador da participação industrial. |
+| URL de download verificada | `https://dadosabertos.anm.gov.br/CFEM/CFEM_Arrecadacao_2017_2021.csv` | `https://ftp.ibge.gov.br/Pib_Municipios/2021/base/base_de_dados_2010_2021_txt.zip` |
+| Data/hora da coleta (UTC) | `2026-12-06T16:37:24.939621+00:00` | `2026-12-06T16:37:25.831439+00:00` |
+| Tamanho (bytes) | `83.918.433` | `7.050.962` (ZIP) / `84.065.850` (TXT interno) |
+| Checksum SHA-256 | `f954fd91d98a08e5627b32641defd8033f2afc52cf80df8a21f211c2cc16da26` | `d83d0d2c2600f61f70ce0ff6d0584f5c2986e1102c43efcf5fa22698281e9df6` (ZIP) |
+| Formato e encoding | CSV (`cp1252`, separador `,`, aspas `"`, decimal `,`) | ZIP com TXT posicional de 1.256 bytes/linha (`cp1252`, decimal `.`) e PDF |
+| Dimensão total | `624.357` linhas × `14` colunas | `66.825` linhas × `43` colunas |
+| Recorte `PA`, 2018–2021 | `25.228` recolhimentos (`78` municípios, `261` município-anos) | `576` registros (`144` municípios × `4` anos) |
+| Licenciamento / termos | Dados abertos (PDA/ANM, LAI nº 12.527/2011; portal gov.br em CC BY-ND 3.0) | Dados estatísticos abertos (PDA/IBGE, LAI nº 12.527/2011, uso público com citação) |
 
-Os metadados do agregado 5938 do SIDRA corroboram a periodicidade anual e as unidades do PIB total e dos VABs. O PIB per capita está no leiaute do arquivo escolhido. As quatro medidas virão da mesma publicação municipal. [Metadados do IBGE](https://servicodados.ibge.gov.br/api/v3/agregados/5938/metadados)
+## Achados relevantes na comparação entre documentação e arquivos reais
 
-## Questões de viabilidade
+- **Delimitador da ANM:** o arquivo `metadados-cfem.ods` da própria ANM descreve o CSV como separado por ponto e vírgula, porém a inspeção direta de `CFEM_Arrecadacao_2017_2021.csv` demonstrou delimitador **vírgula** com campos entre aspas duplas e vírgula como separador decimal.
+- **Presença de `CodigoMunicipio` na ANM:** o dicionário PDF legado citado na Missão 01 (`app.anm.gov.br/.../Dicionário de Dados - CFEM.pdf`) retornou HTTP 502 nesta verificação e não trazia `CodigoMunicipio`. Entretanto, o arquivo `metadados-cfem.ods` (agora acessível em `https://dadosabertos.anm.gov.br/CFEM/metadados-cfem.ods`) registra a inclusão de `CodigoMunicipio` e `DataCriacao` em `12/09/2025`, confirmada nas 14 colunas reais do CSV.
+- **Compatibilidade territorial plena:** todos os `78` municípios do Pará presentes na ANM (2018–2021) correspondem 1:1 tanto por `CodigoMunicipio` quanto por normalização simples de `Município` aos `144` municípios do Pará no IBGE, sem ambiguidades nem divergências ortográficas. Nos nomes brutos, `77` diferem apenas por caixa alta na ANM e `1` (`Santa Izabel do Pará`) coincide integralmente.
+- **Cobertura e interpretação de ausências:** dos `576` município-anos do IBGE no Pará (2018–2021), `261` possuem recolhimentos na ANM e `315` não possuem registro. Não há valores iguais a zero na ANM. Além disso, há `208` registros globais em 2018–2021 com `UF` e `Município` vazios e `CodigoMunicipio = 0`, impossibilitando imputação automática de zero para municípios ausentes.
+- **Qualidade e proteção de dados pessoais:** o CSV da ANM inclui CPFs completos na coluna `CPF_CNPJ`, que não deve propagar além da Bronze/inspeção inicial. Também existem `23` linhas excedentes integralmente duplicadas nas 14 colunas no recorte PA 2018–2021 (impacto de R$ 57.208,55 ou 0,00050% do total), cujo tratamento será decidido formalmente na Missão 04.
 
-O catálogo federal requer JavaScript e a tentativa de ler `metadados-cfem.ods` diretamente retornou HTTP 403. A identificação do arquivo e das variáveis da ANM se apoia no índice oficial e no dicionário PDF. A cobertura anunciada pelos órgãos sustenta o período proposto. Restam verificar as condições de reutilização, a versão dos arquivos, os registros por município e ano, a correspondência territorial, a cardinalidade e o significado das ausências. Uma linha da ANM sem vínculo ou um município do IBGE sem registro de CFEM exige investigação antes de qualquer imputação.
+## Candidatas fora do escopo
 
-Anuário Mineral, produção mineral e Cadastro Mineiro ficaram fora do recorte proposto. FAPESPA, Novo CAGED e RAIS permanecem apenas no histórico de candidatas. O SIDRA foi usado para consulta de metadados do próprio PIB. [Cadastro das duas fontes](../../config/sources.yaml)
+Anuário Mineral Brasileiro, produção mineral e Cadastro Mineiro permaneceram fora do recorte de arrecadação. FAPESPA, Novo CAGED e RAIS permaneceram apenas no histórico preliminar. O cadastro estrutural das duas fontes selecionadas permanece em [config/sources.yaml](../../config/sources.yaml), preservando o contrato da fundação até a implementação da Bronze.
