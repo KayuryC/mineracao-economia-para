@@ -1,0 +1,35 @@
+# A investigação dos datasets está prevista para a Missão 02.
+pending_fields:
+  - download_url
+  - license
+  - available_period
+  - spatial_coverage
+  - granularity
+  - integration_keys
+sources:
+  - id: anm
+    name: Agência Nacional de Mineração
+    status: candidate
+    priority: professor_indicated
+    portal: https://www.gov.br/anm/pt-br/acesso-a-informacao/dados-abertos/bases-de-dados
+    candidates:
+      - Compensação Financeira pela Exploração de Recursos Minerais (CFEM)
+      - Anuário Mineral Brasileiro
+      - Produção mineral
+      - Arrecadação mineral
+      - Cadastro Mineiro
+  - id: ibge
+    name: Instituto Brasileiro de Geografia e Estatística
+    status: candidate
+  - id: sidra
+    name: Sistema IBGE de Recuperação Automática
+    status: candidate
+  - id: fapespa
+    name: Fundação Amazônia de Amparo a Estudos e Pesquisas
+    status: candidate
+  - id: novo_caged
+    name: Novo CAGED
+    status: candidate
+  - id: rais
+    name: Relação Anual de Informações Sociais
+    status: candidate

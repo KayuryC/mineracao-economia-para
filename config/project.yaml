@@ -1,0 +1,7 @@
+name: Mineração e Economia Municipal no Pará
+paths:
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+  metadata: data/metadata
+  logs: logs
