@@ -34,4 +34,4 @@ pipeline:
 	$(VENV_PYTHON) -m mineracao_economia_para.pipeline --stage gold
 
 notebook:
-	$(VENV_PYTHON) -m notebook notebooks/
+	$(VENV_PYTHON) -m notebook notebooks/municipal_mining_economy.ipynb

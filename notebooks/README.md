@@ -1,3 +1,5 @@
 # Notebooks
 
-A Missão 06 deverá documentar a Gold em notebook descritivo com granularidade, cobertura, campos, limitações, tabelas e hipóteses relacionadas. Execute `make notebook` na raiz para abrir o Jupyter localmente.
+- [municipal_mining_economy.ipynb](municipal_mining_economy.ipynb) — Notebook descritivo final da Missão 06, alimentado exclusivamente por `data/gold/municipal_mining_economy.parquet`.
+
+Execute `make pipeline` para gerar a Gold (caso ainda não exista localmente) e `make notebook` na raiz do projeto para abrir o notebook no Jupyter.
