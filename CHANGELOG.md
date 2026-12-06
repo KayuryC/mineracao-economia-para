@@ -1,5 +1,13 @@
 # Histórico de mudanças
 
+## Alterações desde 0.1.0 — Missão 03 (2026-12-06)
+
+- Formalizada a aprovação das fontes ANM e IBGE em `config/sources.yaml`, `config/project.yaml` e `ROADMAP.md`.
+- Implementada a ingestão da camada Bronze (`src/mineracao_economia_para/bronze/ingest.py`) com leitura das URLs configuradas, reaproveitamento verificado dos arquivos da Missão 02, download HTTP em streaming com tratamento de falhas, proteção contra sobrescrita silenciosa e geração de `data/metadata/bronze_manifest.json`.
+- Estendida a CLI (`--stage bronze`) e adicionado o alvo `make bronze`.
+- Adicionados nove testes automatizados offline para a Bronze em `tests/test_bronze.py` e registradas as decisões `DEC-006` a `DEC-008`.
+- Validada a execução real e reexecução idempotente da Bronze com preservação dos hashes SHA-256 de referência e isolamento dos dados brutos via `.gitignore`.
+
 ## Alterações desde 0.1.0 — Missão 02 (2026-12-06)
 
 - Realizada coleta diagnóstica e verificação de integridade (SHA-256, tamanho, encoding, delimitador e leiaute) dos arquivos oficiais da ANM (`CFEM_Arrecadacao_2017_2021.csv`) e do IBGE (`base_de_dados_2010_2021_txt.zip`).

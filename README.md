@@ -4,7 +4,7 @@ Projeto acadêmico da disciplina de Ciência de Dados sobre mineração e econom
 
 ## O que já pode ser executado
 
-A versão 0.1.0 instala o pacote e verifica as configurações e os diretórios do projeto. As camadas de dados estão reservadas para missões posteriores. O [relatório da Missão 00](docs/missions/mission_00_report.md) reúne evidências de execução.
+O pacote instala a verificação estrutural e a camada **Bronze**, que obtém ou reaproveita localmente os arquivos originais da ANM e do IBGE em `data/bronze/{anm,ibge}/`, valida checksums SHA-256 e gera o manifesto [bronze_manifest.json](data/metadata/bronze_manifest.json). As camadas Silver e Gold permanecem reservadas para as próximas missões. Consulte os relatórios da [Missão 00](docs/missions/mission_00_report.md) e da [Missão 03](docs/missions/mission_03_report.md).
 
 ## Percurso acadêmico
 
@@ -46,6 +46,7 @@ git clone https://github.com/KayuryC/mineracao-economia-para.git
 cd mineracao-economia-para
 make install
 make check
+make bronze
 ```
 
 No macOS/Linux, o bootstrap procura `python3.12` no PATH. Use `PYTHON=/caminho/para/python3.12 make install` para indicar outro executável. No Windows com PowerShell e o launcher Python, execute `.\scripts\bootstrap.ps1` e ative o ambiente com `.\.venv\Scripts\Activate.ps1`.
@@ -63,6 +64,7 @@ python -m ruff check .
 python -m ruff format --check .
 python -m pytest
 python -m mineracao_economia_para.pipeline --check
+python -m mineracao_economia_para.pipeline --stage bronze
 ```
 
 | Comando | Efeito ou equivalente com a venv ativa |
@@ -72,6 +74,7 @@ python -m mineracao_economia_para.pipeline --check
 | `make lint` | `python -m ruff check .` |
 | `make format` | `python -m ruff format .` |
 | `make check` | Executa pip check, lint, conferência do formato, testes e verificação estrutural |
+| `make bronze` | `python -m mineracao_economia_para.pipeline --stage bronze` |
 | `make notebook` | `python -m notebook notebooks/` |
 
 A verificação emite eventos JSON em stderr. Código 0 indica estrutura válida, 1 indica falha de configuração ou estrutura e 2 indica uso inválido da CLI. Na instalação editável, a raiz é descoberta pelo pacote. Use `--root CAMINHO` para verificar outro checkout. Exporte `PROJECT_LOG_LEVEL` para ajustar o log, conforme `.env.example`.

@@ -1,0 +1,37 @@
+{
+  "stage": "bronze",
+  "generated_at_utc": "2026-12-06T17:05:33.141272+00:00",
+  "privacy_note": "Arquivos brutos mantidos exclusivamente fora do Git. A coluna CPF_CNPJ da ANM será descartada na Silver.",
+  "sources": [
+    {
+      "source_id": "anm",
+      "dataset": "Arrecadação da CFEM",
+      "url": "https://dadosabertos.anm.gov.br/CFEM/CFEM_Arrecadacao_2017_2021.csv",
+      "format": "csv",
+      "relative_path": "data/bronze/anm/CFEM_Arrecadacao_2017_2021.csv",
+      "size_bytes": 83918433,
+      "sha256": "f954fd91d98a08e5627b32641defd8033f2afc52cf80df8a21f211c2cc16da26",
+      "expected_sha256": "f954fd91d98a08e5627b32641defd8033f2afc52cf80df8a21f211c2cc16da26",
+      "matches_reference_snapshot": true,
+      "status": "reused_bronze",
+      "collected_at_utc": "2026-12-06T17:05:32.933003+00:00",
+      "last_verified_at_utc": "2026-12-06T17:05:33.108264+00:00",
+      "source_last_modified": "Sun, 06 Dec 2026 09:03:15 GMT"
+    },
+    {
+      "source_id": "ibge",
+      "dataset": "Produto Interno Bruto dos Municípios",
+      "url": "https://ftp.ibge.gov.br/Pib_Municipios/2021/base/base_de_dados_2010_2021_txt.zip",
+      "format": "zip",
+      "relative_path": "data/bronze/ibge/base_de_dados_2010_2021_txt.zip",
+      "size_bytes": 7050962,
+      "sha256": "d83d0d2c2600f61f70ce0ff6d0584f5c2986e1102c43efcf5fa22698281e9df6",
+      "expected_sha256": "d83d0d2c2600f61f70ce0ff6d0584f5c2986e1102c43efcf5fa22698281e9df6",
+      "matches_reference_snapshot": true,
+      "status": "reused_bronze",
+      "collected_at_utc": "2026-12-06T17:05:33.028485+00:00",
+      "last_verified_at_utc": "2026-12-06T17:05:33.138418+00:00",
+      "source_last_modified": "Tue, 19 Dec 2023 13:00:01 GMT"
+    }
+  ]
+}
