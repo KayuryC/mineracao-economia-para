@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## Alterações desde 0.1.0 — Missão 06 (2026-12-06)
+
+- Criado e executado o notebook descritivo `notebooks/municipal_mining_economy.ipynb` com as 10 seções acadêmicas, 4 gráficos Plotly alimentados exclusivamente pela Gold, dicionário de dados, relação com H1–H3 e limitações.
+- Atualizados `Makefile` (`make notebook` apontando diretamente para o notebook final) e `notebooks/README.md`.
+- Registrada a entrega técnica no relatório `docs/missions/mission_06_report.md` mantendo documentada a escolha pelo notebook descritivo diante da divergência do enunciado sobre dashboards.
+
 ## Alterações desde 0.1.0 — Missão 05 (2026-12-06)
 
 - Implementada a camada Gold via DuckDB (`src/mineracao_economia_para/gold/build.py`) integrando `ibge_pib_municipios.parquet` e `anm_cfem.parquet` por `LEFT JOIN` em `(municipality_code, year)`.
