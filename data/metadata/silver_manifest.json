@@ -1,0 +1,50 @@
+{
+  "stage": "silver",
+  "generated_at_utc": "2026-12-06T17:11:41.644385+00:00",
+  "scope": {
+    "state": "PA",
+    "first_year": 2018,
+    "last_year": 2021
+  },
+  "territorial_compatibility": {
+    "anm_keys": 261,
+    "ibge_keys": 576,
+    "unmatched_anm_keys": 0,
+    "ibge_without_cfem_keys": 315
+  },
+  "outputs": {
+    "anm_cfem": {
+      "source_id": "anm",
+      "bronze_sha256": "f954fd91d98a08e5627b32641defd8033f2afc52cf80df8a21f211c2cc16da26",
+      "bronze_rows": 624357,
+      "filtered_rows": 25228,
+      "silver_rows": 261,
+      "distinct_municipalities": 78,
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "negative_values_count": 0,
+      "zero_values_count": 0,
+      "filtered_total_brl": "11411587924.52",
+      "silver_total_brl": "11411587924.52",
+      "output_path": "anm_cfem.parquet"
+    },
+    "ibge_pib_municipios": {
+      "source_id": "ibge",
+      "bronze_sha256": "d83d0d2c2600f61f70ce0ff6d0584f5c2986e1102c43efcf5fa22698281e9df6",
+      "bronze_rows": 66825,
+      "silver_rows": 576,
+      "municipalities_per_year": {
+        "2018": 144,
+        "2019": 144,
+        "2020": 144,
+        "2021": 144
+      },
+      "gdp_total_brl_sum": "818567168478.00",
+      "output_path": "ibge_pib_municipios.parquet"
+    }
+  }
+}

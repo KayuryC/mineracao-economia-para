@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## Alterações desde 0.1.0 — Missão 04 (2026-12-06)
+
+- Implementada a camada Silver (`src/mineracao_economia_para/silver/{anm,ibge}.py`) e os schemas Pandera (`src/mineracao_economia_para/validation/schemas.py`).
+- Gerados `data/silver/anm_cfem.parquet` (261 município-anos, descarte de `CPF_CNPJ` na leitura e reconciliação exata de R$ 11.411.587.924,52) e `data/silver/ibge_pib_municipios.parquet` (576 município-anos com conversão para reais de PIB e VABs).
+- Adicionados testes offline da Silver (`tests/test_silver.py`), alvo `make silver`, `--stage silver`, manifesto `data/metadata/silver_manifest.json` e relatório `docs/missions/mission_04_report.md`.
+- Registradas e verificadas as decisões `DEC-009` a `DEC-011` em `docs/decisions/operational_decisions.csv`.
+
 ## Alterações desde 0.1.0 — Missão 03 (2026-12-06)
 
 - Formalizada a aprovação das fontes ANM e IBGE em `config/sources.yaml`, `config/project.yaml` e `ROADMAP.md`.

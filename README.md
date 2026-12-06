@@ -4,7 +4,7 @@ Projeto acadêmico da disciplina de Ciência de Dados sobre mineração e econom
 
 ## O que já pode ser executado
 
-O pacote instala a verificação estrutural e a camada **Bronze**, que obtém ou reaproveita localmente os arquivos originais da ANM e do IBGE em `data/bronze/{anm,ibge}/`, valida checksums SHA-256 e gera o manifesto [bronze_manifest.json](data/metadata/bronze_manifest.json). As camadas Silver e Gold permanecem reservadas para as próximas missões. Consulte os relatórios da [Missão 00](docs/missions/mission_00_report.md) e da [Missão 03](docs/missions/mission_03_report.md).
+O pacote instala a verificação estrutural e as camadas **Bronze** e **Silver**, com preservação imutável dos originais em `data/bronze/` e tabelas padronizadas em Parquet em `data/silver/`. A camada Gold será documentada na etapa seguinte. Consulte os relatórios da [Missão 03](docs/missions/mission_03_report.md) e da [Missão 04](docs/missions/mission_04_report.md).
 
 ## Percurso acadêmico
 
@@ -47,6 +47,7 @@ cd mineracao-economia-para
 make install
 make check
 make bronze
+make silver
 ```
 
 No macOS/Linux, o bootstrap procura `python3.12` no PATH. Use `PYTHON=/caminho/para/python3.12 make install` para indicar outro executável. No Windows com PowerShell e o launcher Python, execute `.\scripts\bootstrap.ps1` e ative o ambiente com `.\.venv\Scripts\Activate.ps1`.
@@ -65,6 +66,7 @@ python -m ruff format --check .
 python -m pytest
 python -m mineracao_economia_para.pipeline --check
 python -m mineracao_economia_para.pipeline --stage bronze
+python -m mineracao_economia_para.pipeline --stage silver
 ```
 
 | Comando | Efeito ou equivalente com a venv ativa |
@@ -75,6 +77,7 @@ python -m mineracao_economia_para.pipeline --stage bronze
 | `make format` | `python -m ruff format .` |
 | `make check` | Executa pip check, lint, conferência do formato, testes e verificação estrutural |
 | `make bronze` | `python -m mineracao_economia_para.pipeline --stage bronze` |
+| `make silver` | `python -m mineracao_economia_para.pipeline --stage silver` |
 | `make notebook` | `python -m notebook notebooks/` |
 
 A verificação emite eventos JSON em stderr. Código 0 indica estrutura válida, 1 indica falha de configuração ou estrutura e 2 indica uso inválido da CLI. Na instalação editável, a raiz é descoberta pelo pacote. Use `--root CAMINHO` para verificar outro checkout. Exporte `PROJECT_LOG_LEVEL` para ajustar o log, conforme `.env.example`.
