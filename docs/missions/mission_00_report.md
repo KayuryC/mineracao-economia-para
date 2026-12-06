@@ -6,7 +6,7 @@ A versão 0.1.0 estabelece a base técnica e documental para a pesquisa sobre mi
 
 ## 2. Status da missão
 
-PARTIAL no fechamento pré-commit. As validações locais estão concluídas. O fechamento do Git segue na seção 8.
+**COMPLETED.** Os 30 critérios de aceitação da fundação foram atendidos. A entrega aguarda aprovação do Product Owner.
 
 ## 3. Arquitetura implementada
 
@@ -154,6 +154,8 @@ Streamlit depende de aprovação. A versão de Parquet é uma propriedade de fut
 | Formatação | `make format` e `python -m ruff format --check .` | Aprovada | Código de saída 0. |
 | Testes | `make check` → `python -m pytest` | **18 aprovados, 0 reprovados, 0 ignorados** | 7 de caminhos, 6 de configuração/importação e 5 da CLI. |
 | Fundação | `python -m mineracao_economia_para.pipeline --check` | Aprovada | Evento JSON INFO, 5 diretórios, 6 fontes candidatas, camadas por implementar. |
+| Instalação do zero | `git archive HEAD`, extração em diretório temporário, `make install` e `make check` | Aprovada | Nova venv criada pelo bootstrap, 18 testes aprovados e CLI com saída 0. |
+| Revisão pré-commit | `git status`, `git diff --cached --check`, inventário e inspeção dos arquivos | Aprovada | 53 arquivos, links locais resolvidos, CSV de decisões com 12 colunas e zero linhas de dados. Nenhum dataset, arquivo grande ou padrão de segredo identificado. |
 | Remoto inicial | `git ls-remote --symref` e `git clone` | Verificado | Nenhuma referência anunciada e Git confirmou repositório vazio. |
 
 Os testes cobrem a CLI instalada a partir de outro diretório, YAML inválido, campos ausentes, caminhos externos e sobrepostos, fonte duplicada, arquivo no lugar de diretório, config ausente, log inválido e invocação sem ação. A situação do CI remoto consta na seção 8.
@@ -161,7 +163,11 @@ Os testes cobrem a CLI instalada a partir de outro diretório, YAML inválido, c
 ## 8. Estado do Git
 
 - Branch local `main`. Remote `origin` em [KayuryC/mineracao-economia-para](https://github.com/KayuryC/mineracao-economia-para).
-- Registro anterior ao commit de fundação. Mensagem prevista `chore: initialize data science project foundation`. Hash, push, CI e estado final serão registrados após a operação.
+- Commit de fundação `87ba086be36844b2d5b2ea4d88e3f7d5ca6fc689`, com a mensagem `chore: initialize data science project foundation`.
+- Push realizado com `git push -u origin main`. O Git confirmou a criação de `main` no remoto e o rastreamento de `origin/main`.
+- Após esse push, `git status --short --branch` retornou apenas `## main...origin/main`, com diretório de trabalho limpo.
+- CI remoto do commit de fundação aprovado em Ubuntu e Windows. Ambos concluíram instalação, pip check, Ruff, Pytest e verificação do pipeline. [Execução 47667672649](https://github.com/KayuryC/mineracao-economia-para/actions/runs/47667672649)
+- O fechamento documental atualiza este relatório e o roadmap em um commit posterior. Consulte o histórico de `main` para identificar a revisão publicada.
 
 ## 9. Critérios de aceitação
 
@@ -192,8 +198,8 @@ Os testes cobrem a CLI instalada a partir de outro diretório, YAML inválido, c
 - [x] Formatação verificada.
 - [x] GitHub Actions configurado.
 - [x] Documentação de instalação reproduzível.
-- [ ] Primeiro commit criado.
-- [ ] Push realizado ou impedimento devidamente documentado.
+- [x] Primeiro commit criado.
+- [x] Push realizado ou impedimento devidamente documentado.
 - [x] Relatório da missão produzido.
 
 ## 10. Limitações e pendências
@@ -202,7 +208,7 @@ O sandbox exigiu acesso de rede autorizado para Git e instalação das dependên
 
 ## 11. Instruções de execução
 
-Com Git e Python 3.12 disponíveis, na raiz do clone:
+Com Git e Python 3.12 disponíveis, execute na raiz do clone.
 
 ```sh
 make install
