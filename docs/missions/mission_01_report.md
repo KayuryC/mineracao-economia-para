@@ -69,6 +69,7 @@ A tabela proposta `municipal_mining_economy` tem chave `municipality_code` + `ye
 | Dependências e estilo | `make check` executou pip check e Ruff. Dependências consistentes, lint e formatação aprovados. |
 | Testes existentes | Pytest aprovou 18 testes, com zero falhas e zero ignorados. |
 | Fundação | A CLI verificou cinco diretórios e duas fontes, com saída 0. |
+| Consistência documental | Conferência local da pergunta e das três hipóteses com o texto da atribuição, dos dois produtores no YAML, das cinco referências e dos destinos de links locais. Relatório com 17 seções e 20 itens de aceite. |
 | Integridade do escopo | Revisão dos diffs por responsabilidade. A entrega altera documentação e configurações. Os testes, as dependências e o código das camadas foram preservados. |
 
 ## 12. Commits realizados
@@ -76,12 +77,13 @@ A tabela proposta `municipal_mining_economy` tem chave `municipality_code` + `ye
 - `ca6a402` — Regras permanentes de simplicidade acadêmica e desenvolvimento.
 - `737d94a` — Pergunta, recortes e redação inicial de H1–H3.
 - `6eccb2a` — Fontes, documentação de variáveis e bibliografia.
+- `fd69bad` — Relatório da missão, README, changelog e roadmap.
 
-O commit de entrega reúne o relatório, o README, o changelog e o roadmap. A identidade de cada revisão pode ser conferida no histórico de `main`.
+O fechamento documental acrescenta a evidência de publicação e CI ao histórico da entrega.
 
 ## 13. Situação do push e da CI
 
-Registro anterior à publicação do relatório. A situação remota será conferida após o push autorizado.
+O push não destrutivo de `ba5f891` a `fd69bad` publicou os quatro commits em `origin/main`. A consulta `git ls-remote` confirmou a revisão `fd69bad7bc86c24d0076835c810155f083e27330`. O GitHub Actions concluiu com sucesso os jobs de Ubuntu e Windows nesse commit de entrega. [Execução 47671135198](https://github.com/KayuryC/mineracao-economia-para/actions/runs/47671135198)
 
 ## 14. Checklist dos critérios de aceitação
 
@@ -103,16 +105,16 @@ Registro anterior à publicação do relatório. A situação remota será confe
 - [x] Linting e formatação aprovados.
 - [x] Roadmap e changelog atualizados.
 - [x] Commits organizados por responsabilidade.
-- [ ] Push realizado ou impedimento documentado.
+- [x] Push realizado ou impedimento documentado.
 - [x] Relatório final produzido.
 
 ## 15. Explicação para apresentação acadêmica
 
-Queremos saber se, em um mesmo ano, os municípios paraenses onde se recolhe mais CFEM também costumam apresentar economias maiores ou com maior presença da indústria. A CFEM é a compensação financeira devida pelo aproveitamento econômico dos recursos minerais. O recolhimento é atribuído ao lugar da extração. Já a distribuição segue regras de repasse e pode beneficiar outros municípios. Por isso, usamos o arquivo de arrecadação da ANM.
+Queremos saber se, em um mesmo ano, os municípios paraenses onde se recolhe mais CFEM também costumam apresentar economias maiores ou com maior presença da indústria. CFEM significa Compensação Financeira pela Exploração de Recursos Minerais. É o valor devido pelo aproveitamento econômico desses recursos. O recolhimento é atribuído ao lugar da extração. Já a distribuição segue regras de repasse e pode beneficiar outros municípios. Por isso, usamos o arquivo de arrecadação da ANM.
 
 O IBGE fornece a outra metade da comparação. Imagine uma fábrica que compra materiais e vende um produto acabado. Ao descontar do que produziu o valor dos insumos e serviços consumidos, encontramos o valor que a fábrica acrescentou à economia. Esse é o princípio do VAB. Somando o VAB das atividades municipais e os impostos líquidos de subsídios sobre produtos, chegamos ao PIB municipal.
 
-As três hipóteses olham para aspectos diferentes da mesma economia. H1 usa o PIB total para descrever seu tamanho. H2 divide a atenção entre produção e população usando o PIB por habitante já publicado pelo IBGE. Esse quociente pode ser alto mesmo quando a renda está concentrada. H3 pergunta qual fração do valor adicionado vem da indústria, que inclui mineração, construção e transformação, entre outras atividades.
+As três hipóteses olham para aspectos diferentes da mesma economia. H1 usa o PIB total para descrever seu tamanho. H2 considera o tamanho da população ao comparar a arrecadação com o PIB por habitante já publicado pelo IBGE. Esse quociente pode ser alto mesmo quando a renda está concentrada. H3 pergunta qual fração do valor adicionado vem da indústria, que inclui mineração, construção e transformação, entre outras atividades.
 
 O período de 2018 a 2021 foi proposto antes de olhar os números. A ANM lista os recolhimentos desse intervalo e o IBGE fornece a divisão por setor necessária a H3. Para integrar as bases, será preciso identificar o mesmo município nas duas fontes, somar recolhimentos válidos por ano e ligar o total à linha daquele município e ano no IBGE. Se faltar a correspondência, a lacuna deve ficar visível. Registrar zero exigiria evidência de arrecadação zero.
 
