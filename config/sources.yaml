@@ -1,35 +1,28 @@
-# A investigação dos datasets está prevista para a Missão 02.
-pending_fields:
-  - download_url
-  - license
-  - available_period
-  - spatial_coverage
-  - granularity
-  - integration_keys
+# Fontes prioritárias propostas. Seleção final e cobertura efetiva dependem da Missão 02.
 sources:
   - id: anm
     name: Agência Nacional de Mineração
     status: candidate
     priority: professor_indicated
+    dataset: Arrecadação da CFEM
     portal: https://www.gov.br/anm/pt-br/acesso-a-informacao/dados-abertos/bases-de-dados
-    candidates:
-      - Compensação Financeira pela Exploração de Recursos Minerais (CFEM)
-      - Anuário Mineral Brasileiro
-      - Produção mineral
-      - Arrecadação mineral
-      - Cadastro Mineiro
+    catalog: https://dados.gov.br/dados/conjuntos-dados/sistema-arrecadacao
+    directory: https://dadosabertos.anm.gov.br/CFEM/
+    resource: CFEM_Arrecadacao_2017_2021.csv
+    period_basis: payment_year
+    location_basis: extraction_municipality
+    original_unit: BRL
   - id: ibge
     name: Instituto Brasileiro de Geografia e Estatística
     status: candidate
-  - id: sidra
-    name: Sistema IBGE de Recuperação Automática
-    status: candidate
-  - id: fapespa
-    name: Fundação Amazônia de Amparo a Estudos e Pesquisas
-    status: candidate
-  - id: novo_caged
-    name: Novo CAGED
-    status: candidate
-  - id: rais
-    name: Relação Anual de Informações Sociais
-    status: candidate
+    dataset: Produto Interno Bruto dos Municípios
+    reference_year: 2021
+    portal: https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html
+    directory: https://ftp.ibge.gov.br/Pib_Municipios/2021/base/
+    resource: base_de_dados_2010_2021_txt.zip
+    layout: layout_da_base_de_dados_2010_2021_em_formato_txt.pdf
+    original_units:
+      gdp: thousand_BRL
+      gdp_per_capita: BRL_per_person
+      industry_gva: thousand_BRL
+      total_gva: thousand_BRL

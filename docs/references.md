@@ -1,7 +1,11 @@
-# Referências disponíveis
+# Referências da pesquisa
 
-O documento “Projeto de Ciência de Dados — Pesquisa orientada a dados paraenses” foi identificado pelo Product Owner. Os requisitos comunicados estão registrados na [matriz acadêmica](requirements/academic_requirements.md). A bibliografia científica será tratada na Missão 01.
+Cinco referências verificadas em **6 de dezembro de 2026**. Os endereços operacionais de acesso às duas bases e aos seus leiautes constam do [catálogo de fontes](datasets/source_catalog.md).
 
-- Portal de bases da fonte indicada pelo professor. [Agência Nacional de Mineração](https://www.gov.br/anm/pt-br/acesso-a-informacao/dados-abertos/bases-de-dados)
-- Portais institucionais para avaliação posterior. [IBGE](https://www.ibge.gov.br/) e [SIDRA](https://sidra.ibge.gov.br/)
-- Ações oficiais empregadas na integração contínua. [Checkout](https://github.com/actions/checkout) e [Setup Python](https://github.com/actions/setup-python)
+1. **Caitano, Thamires Beatriz dos Santos, e Morales, Gundisalvo Piratoba (2022).** *Potencial dos royalties minerais na promoção do desenvolvimento socioeconômico de municípios do estado do Pará, Brasil*. Revista Brasileira de Gestão e Desenvolvimento Regional, 18(3). Contextualiza o uso de indicadores municipais e a distinção entre atividade mineral e aplicação local de royalties em Parauapebas e Canaã dos Carajás. [Artigo e DOI](https://doi.org/10.54399/rbgdr.v18i3.5861)
+2. **Agência Nacional de Mineração (2026).** *CFEM: entenda a diferença entre arrecadação e distribuição dos recursos aos municípios*. Publicado em 25 de setembro. Explica a compensação e a separação entre local do recolhimento e destino dos repasses. [ANM](https://www.gov.br/anm/pt-br/assuntos/noticias/cfem-entenda-a-diferenca-entre-arrecadacao-e-distribuicao-dos-recursos-aos-municipios)
+3. **Agência Nacional de Mineração (s.d.).** *Dicionário de Dados – CFEM*. Define território, tempo e unidade monetária do registro de arrecadação e descreve separadamente os registros de distribuição e autuação. [Dicionário da ANM](https://app.anm.gov.br/dadosabertos/arrecadacao/Dicion%C3%A1rio%20de%20Dados%20-%20CFEM.pdf)
+4. **IBGE, Coordenação de Contas Nacionais (2023).** *Produto interno bruto dos municípios 2021*. A edição e o leiaute que a acompanha fundamentam a unidade municipal, as variáveis a preços correntes, o cálculo por habitante e a decomposição do valor adicionado. [Publicação do IBGE](https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html?edicao=38672) · [Base e leiaute da edição](https://ftp.ibge.gov.br/Pib_Municipios/2021/base/)
+5. **Hernán, Miguel A., e Robins, James M. (2020).** *Causal Inference: What If*. Boca Raton, Chapman & Hall/CRC. O capítulo inicial distingue a comparação entre grupos observados da comparação entre resultados sob intervenções alternativas. [Página dos autores](https://miguelhernan.org/whatifbook)
+
+O enunciado da disciplina é identificado pelo PO como “Projeto de Ciência de Dados — Pesquisa orientada a dados paraenses”. As exigências comunicadas estão na [matriz acadêmica](requirements/academic_requirements.md). A documentação técnica da fundação continua disponível em [Checkout](https://github.com/actions/checkout) e [Setup Python](https://github.com/actions/setup-python).
