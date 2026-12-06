@@ -1,7 +1,7 @@
 {
   "stage": "gold",
   "table_name": "municipal_mining_economy",
-  "generated_at_utc": "2026-12-06T17:15:09.649528+00:00",
+  "generated_at_utc": "2026-12-06T19:43:23.628471+00:00",
   "output_path": "data/gold/municipal_mining_economy.parquet",
   "rows": 576,
   "columns": [
