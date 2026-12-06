@@ -1,6 +1,6 @@
 VENV_PYTHON := .venv/bin/python
 
-.PHONY: install test lint format check notebook
+.PHONY: install test lint format check bronze notebook
 install:
 	sh scripts/bootstrap.sh
 
@@ -18,6 +18,9 @@ check: lint
 	$(VENV_PYTHON) -m ruff format --check .
 	$(VENV_PYTHON) -m pytest
 	$(VENV_PYTHON) -m mineracao_economia_para.pipeline --check
+
+bronze:
+	$(VENV_PYTHON) -m mineracao_economia_para.pipeline --stage bronze
 
 notebook:
 	$(VENV_PYTHON) -m notebook notebooks/
