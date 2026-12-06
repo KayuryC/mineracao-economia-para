@@ -1,6 +1,6 @@
 # Mineração e Economia Municipal no Pará
 
-Projeto acadêmico da disciplina de Ciência de Dados sobre a relação entre mineração e desenvolvimento socioeconômico nos municípios paraenses. O objetivo é construir, com fontes públicas, uma base analítica cuja origem e transformações possam ser reconstituídas. O tema e o recorte espacial estão definidos. A pergunta, o período, as hipóteses e os indicadores aguardam aprovação do Product Owner.
+Projeto acadêmico da disciplina de Ciência de Dados sobre mineração e economia municipal no Pará. A pergunta proposta é **“Qual é a relação entre a arrecadação da CFEM e os indicadores econômicos dos municípios do Pará entre 2018 e 2021?”** O desenho prevê comparar municípios dentro de cada ano pelo PIB total, pelo PIB per capita e pela participação da indústria no valor adicionado bruto. A pergunta, o recorte e as três hipóteses aguardam aprovação científica do Product Owner. [Desenho da pesquisa](docs/research/research_design.md) · [Hipóteses v1.0](docs/research/research_hypotheses.md)
 
 ## O que já pode ser executado
 
@@ -8,7 +8,7 @@ A versão 0.1.0 instala o pacote e verifica as configurações e os diretórios 
 
 ## Percurso acadêmico
 
-A pesquisa deverá explicitar espaço e tempo, formular pelo menos três hipóteses testáveis e integrar pelo menos dois datasets públicos de fontes distintas. Os quatro entregáveis são o documento de pesquisa com fundamentação bibliográfica, o pipeline reexecutável, a Gold documentada e o registro de decisões. Cada tabela Gold terá dicionário e vínculo com as hipóteses examináveis. Consulte os [requisitos acadêmicos](docs/requirements/academic_requirements.md).
+A pesquisa deverá explicitar espaço e tempo, examinar exatamente três hipóteses testáveis e integrar as duas bases públicas propostas em uma tabela Gold principal. Os quatro entregáveis são o documento de pesquisa com fundamentação bibliográfica, o pipeline reexecutável, a Gold documentada e o registro de decisões. Cada tabela Gold terá dicionário e vínculo com as hipóteses examináveis. Consulte os [requisitos acadêmicos](docs/requirements/academic_requirements.md).
 
 ```mermaid
 flowchart TD
@@ -35,7 +35,7 @@ O desenho prevê Python, Requests para HTTP, Pandas e DuckDB para transformaçã
 | `scripts/`, `tests/`, `.github/` | Instalação, testes e integração contínua |
 | `notebooks/`, `app/`, `logs/` | Apresentação futura, interface condicionada e logs locais |
 
-A ANM tem prioridade na investigação de CFEM, Anuário Mineral Brasileiro, produção, arrecadação e Cadastro Mineiro. IBGE, SIDRA, FAPESPA, Novo CAGED e RAIS são candidatos à integração. A Missão 02 verificará acesso, cobertura, termos e chaves. Consulte o [catálogo](docs/datasets/source_catalog.md) e os [portais oficiais](docs/references.md).
+As fontes prioritárias são a arrecadação da CFEM por local de extração (ANM) e o PIB dos Municípios com abertura setorial (IBGE). A compatibilidade documental do período foi verificada. A cobertura efetiva, os termos de uso e o vínculo territorial dependem da Missão 02. Consulte o [catálogo](docs/datasets/source_catalog.md), as [referências](docs/references.md) e o [relatório da Missão 01](docs/missions/mission_01_report.md).
 
 ## Instalação
 
