@@ -4,7 +4,7 @@
 
 ## 1. Artefato entregue
 
-- Notebook único: [municipal_mining_economy.ipynb](../../notebooks/municipal_mining_economy.ipynb) (`106.620` bytes com saídas executadas preservadas).
+- Notebook único: [municipal_mining_economy.ipynb](../../notebooks/municipal_mining_economy.ipynb) (`106.688` bytes com saídas executadas preservadas).
 - Estrutura em 10 seções cobrindo identificação da pesquisa, fontes oficiais (ANM e IBGE), arquitetura do pipeline com contagens reais, carregamento da Gold, qualidade e cobertura (`576` registros, `144` municípios, `0` duplicatas, `315` nulos preservados na CFEM), 4 visualizações descritivas em Plotly, dicionário das 9 colunas, mapeamento às hipóteses H1–H3, 9 limitações explícitas e encerramento.
 
 ## 2. Validação da execução

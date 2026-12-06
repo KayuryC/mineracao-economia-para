@@ -1,5 +1,11 @@
 # Histórico de mudanças
 
+## Alterações desde 0.1.0 — Missão 07 (2026-12-06)
+
+- Consolidado o documento científico final em `docs/research/research_report.md` (21 seções, cinco referências verificadas, hipóteses H1–H3 v1.0 preservadas).
+- Criado o guia didático de apresentação acadêmica em `docs/presentation_guide.md` (roteiro de ~10 minutos e 15 perguntas e respostas).
+- Adicionada a seção `Entregáveis acadêmicos` ao `README.md` com links relativos funcionais e auditadas as 13 decisões em `docs/decisions/operational_decisions.csv` (`docs/missions/mission_07_report.md`).
+
 ## Alterações desde 0.1.0 — Missão 06 (2026-12-06)
 
 - Criado e executado o notebook descritivo `notebooks/municipal_mining_economy.ipynb` com as 10 seções acadêmicas, 4 gráficos Plotly alimentados exclusivamente pela Gold, dicionário de dados, relação com H1–H3 e limitações.

@@ -6,6 +6,17 @@ Projeto acadêmico da disciplina de Ciência de Dados sobre mineração e econom
 
 O pacote executa integralmente o pipeline Medallion (**Bronze**, **Silver** e **Gold**), preservando os originais em `data/bronze/`, padronizando as bases em `data/silver/` e gerando a tabela analítica `data/gold/municipal_mining_economy.parquet` (`576` linhas × `9` colunas) com [dicionário documentado](docs/data_dictionary/municipal_mining_economy.md). Consulte os relatórios da [Missão 03](docs/missions/mission_03_report.md), [Missão 04](docs/missions/mission_04_report.md) e [Missão 05](docs/missions/mission_05_report.md).
 
+## Entregáveis acadêmicos
+
+| Entregável | Localização |
+|---|---|
+| Documento de pesquisa | [docs/research/research_report.md](docs/research/research_report.md) |
+| Pipeline reproduzível | [src/](src/) e [instruções de instalação e execução](#instalação) |
+| Gold documentada | [Notebook descritivo](notebooks/municipal_mining_economy.ipynb) e [dicionário de dados](docs/data_dictionary/municipal_mining_economy.md) |
+| Registro de decisões | [docs/decisions/operational_decisions.csv](docs/decisions/operational_decisions.csv) |
+
+Guia de estudo para apresentação oral: [docs/presentation_guide.md](docs/presentation_guide.md).
+
 ## Percurso acadêmico
 
 A pesquisa deverá explicitar espaço e tempo, examinar exatamente três hipóteses testáveis e integrar as duas bases públicas propostas em uma tabela Gold principal. Os quatro entregáveis são o documento de pesquisa com fundamentação bibliográfica, o pipeline reexecutável, a Gold documentada e o registro de decisões. Cada tabela Gold terá dicionário e vínculo com as hipóteses examináveis. Consulte os [requisitos acadêmicos](docs/requirements/academic_requirements.md).
