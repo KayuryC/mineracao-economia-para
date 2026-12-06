@@ -1,8 +1,5 @@
 # Dicionário da camada Gold
 
-A Missão 05 documentará cada tabela com finalidade, granularidade, chave, datasets de origem, versão e IDs das hipóteses que seus dados permitirão examinar.
+A tabela analítica principal da camada Gold está documentada com tipos, unidades, regras de derivação, cobertura, limitações e vínculo com as três hipóteses científicas em:
 
-| Campo | Tipo | Significado | Unidade | Admite ausência | Origem | Regra de derivação ou agregação | Hipótese |
-|---|---|---|---|---|---|---|---|
-
-Registre domínios válidos, limitações temporais e de cobertura. Documente como reproduzir cada indicador a partir da Silver.
+- [municipal_mining_economy.md](municipal_mining_economy.md) — Dicionário completo de `data/gold/municipal_mining_economy.parquet` (`576` linhas × `9` colunas, chave composta `municipality_code` + `year`).

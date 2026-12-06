@@ -4,7 +4,7 @@ Projeto acadêmico da disciplina de Ciência de Dados sobre mineração e econom
 
 ## O que já pode ser executado
 
-O pacote instala a verificação estrutural e as camadas **Bronze** e **Silver**, com preservação imutável dos originais em `data/bronze/` e tabelas padronizadas em Parquet em `data/silver/`. A camada Gold será documentada na etapa seguinte. Consulte os relatórios da [Missão 03](docs/missions/mission_03_report.md) e da [Missão 04](docs/missions/mission_04_report.md).
+O pacote executa integralmente o pipeline Medallion (**Bronze**, **Silver** e **Gold**), preservando os originais em `data/bronze/`, padronizando as bases em `data/silver/` e gerando a tabela analítica `data/gold/municipal_mining_economy.parquet` (`576` linhas × `9` colunas) com [dicionário documentado](docs/data_dictionary/municipal_mining_economy.md). Consulte os relatórios da [Missão 03](docs/missions/mission_03_report.md), [Missão 04](docs/missions/mission_04_report.md) e [Missão 05](docs/missions/mission_05_report.md).
 
 ## Percurso acadêmico
 
@@ -48,6 +48,8 @@ make install
 make check
 make bronze
 make silver
+make gold
+make pipeline
 ```
 
 No macOS/Linux, o bootstrap procura `python3.12` no PATH. Use `PYTHON=/caminho/para/python3.12 make install` para indicar outro executável. No Windows com PowerShell e o launcher Python, execute `.\scripts\bootstrap.ps1` e ative o ambiente com `.\.venv\Scripts\Activate.ps1`.
@@ -67,6 +69,8 @@ python -m pytest
 python -m mineracao_economia_para.pipeline --check
 python -m mineracao_economia_para.pipeline --stage bronze
 python -m mineracao_economia_para.pipeline --stage silver
+python -m mineracao_economia_para.pipeline --stage gold
+python -m mineracao_economia_para.pipeline --stage all
 ```
 
 | Comando | Efeito ou equivalente com a venv ativa |
@@ -78,6 +82,8 @@ python -m mineracao_economia_para.pipeline --stage silver
 | `make check` | Executa pip check, lint, conferência do formato, testes e verificação estrutural |
 | `make bronze` | `python -m mineracao_economia_para.pipeline --stage bronze` |
 | `make silver` | `python -m mineracao_economia_para.pipeline --stage silver` |
+| `make gold` | `python -m mineracao_economia_para.pipeline --stage gold` |
+| `make pipeline` | Executa Bronze, Silver e Gold sequencialmente |
 | `make notebook` | `python -m notebook notebooks/` |
 
 A verificação emite eventos JSON em stderr. Código 0 indica estrutura válida, 1 indica falha de configuração ou estrutura e 2 indica uso inválido da CLI. Na instalação editável, a raiz é descoberta pelo pacote. Use `--root CAMINHO` para verificar outro checkout. Exporte `PROJECT_LOG_LEVEL` para ajustar o log, conforme `.env.example`.

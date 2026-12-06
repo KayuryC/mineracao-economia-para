@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## Alterações desde 0.1.0 — Missão 05 (2026-12-06)
+
+- Implementada a camada Gold via DuckDB (`src/mineracao_economia_para/gold/build.py`) integrando `ibge_pib_municipios.parquet` e `anm_cfem.parquet` por `LEFT JOIN` em `(municipality_code, year)`.
+- Gerado `data/gold/municipal_mining_economy.parquet` (`576` registros × `9` colunas, `261` com CFEM e `315` nulos preservados, reconciliação integral de R$ 11.411.587.924,52) e manifesto `data/metadata/gold_manifest.json`.
+- Criado o dicionário completo da Gold em `docs/data_dictionary/municipal_mining_economy.md` com mapeamento às hipóteses H1, H2 e H3.
+- Adicionados testes da Gold e do fluxo completo `--stage all` (`tests/test_gold.py`), alvos `make gold` e `make pipeline`, decisões `DEC-012` e `DEC-013` e relatório `docs/missions/mission_05_report.md`.
+
 ## Alterações desde 0.1.0 — Missão 04 (2026-12-06)
 
 - Implementada a camada Silver (`src/mineracao_economia_para/silver/{anm,ibge}.py`) e os schemas Pandera (`src/mineracao_economia_para/validation/schemas.py`).

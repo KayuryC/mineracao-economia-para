@@ -1,0 +1,51 @@
+{
+  "stage": "gold",
+  "table_name": "municipal_mining_economy",
+  "generated_at_utc": "2026-12-06T17:15:09.649528+00:00",
+  "output_path": "data/gold/municipal_mining_economy.parquet",
+  "rows": 576,
+  "columns": [
+    "municipality_code",
+    "municipality_name",
+    "year",
+    "cfem_revenue_brl",
+    "gdp_brl",
+    "gdp_per_capita_brl",
+    "industry_gva_brl",
+    "total_gva_brl",
+    "industry_share_pct"
+  ],
+  "distinct_municipalities": 144,
+  "cfem_matched_rows": 261,
+  "cfem_missing_rows": 315,
+  "cfem_total_brl": "11411587924.52",
+  "gdp_total_brl": "818567168478.00",
+  "industry_share_pct_min": 1.1107,
+  "industry_share_pct_max": 93.8291,
+  "annual_coverage": [
+    {
+      "year": 2018,
+      "municipalities": 144,
+      "with_cfem": 63,
+      "without_cfem": 81
+    },
+    {
+      "year": 2019,
+      "municipalities": 144,
+      "with_cfem": 65,
+      "without_cfem": 79
+    },
+    {
+      "year": 2020,
+      "municipalities": 144,
+      "with_cfem": 63,
+      "without_cfem": 81
+    },
+    {
+      "year": 2021,
+      "municipalities": 144,
+      "with_cfem": 70,
+      "without_cfem": 74
+    }
+  ]
+}
