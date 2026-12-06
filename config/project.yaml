@@ -6,7 +6,7 @@ paths:
   metadata: data/metadata
   logs: logs
 research:
-  status: proposed
+  status: approved
   question: Qual é a relação entre a arrecadação da CFEM e os indicadores econômicos dos municípios do Pará entre 2018 e 2021?
   state: PA
   first_year: 2018
