@@ -35,7 +35,7 @@ O desenho prevê Python, Requests para HTTP, Pandas e DuckDB para transformaçã
 | `scripts/`, `tests/`, `.github/` | Instalação, testes e integração contínua |
 | `notebooks/`, `app/`, `logs/` | Apresentação futura, interface condicionada e logs locais |
 
-As fontes prioritárias são a arrecadação da CFEM por local de extração (ANM) e o PIB dos Municípios com abertura setorial (IBGE). A compatibilidade documental do período foi verificada. A cobertura efetiva, os termos de uso e o vínculo territorial dependem da Missão 02. Consulte o [catálogo](docs/datasets/source_catalog.md), as [referências](docs/references.md) e o [relatório da Missão 01](docs/missions/mission_01_report.md).
+As fontes selecionadas na Missão 02 são a arrecadação da CFEM por local de extração (ANM) e o PIB dos Municípios com abertura setorial (IBGE). A integridade dos arquivos, os termos de uso, o recorte 2018–2021 no Pará e a compatibilidade territorial 1:1 foram verificados nos dados reais, aguardando aprovação do PO para a implementação da Bronze na Missão 03. Consulte o [catálogo](docs/datasets/source_catalog.md), as [referências](docs/references.md), o [relatório da Missão 01](docs/missions/mission_01_report.md) e o [relatório da Missão 02](docs/missions/mission_02_report.md).
 
 ## Instalação
 
