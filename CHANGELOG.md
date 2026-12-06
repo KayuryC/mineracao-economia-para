@@ -1,5 +1,12 @@
 # Histórico de mudanças
 
+## 1.0.0 — 2026-12-06
+
+Versão final de entrega acadêmica consolidando todas as missões (00 a 08):
+
+- Auditoria integral dos requisitos acadêmicos, validação do pipeline em checkout isolado limpo (`git archive HEAD`), verificação do histórico Git contra exposição de dados brutos ou pessoais e registro final em `docs/missions/mission_08_report.md`.
+- Documentação no `README.md` dos procedimentos de obtenção, verificação SHA-256 e tratamento de eventuais atualizações nas fontes oficiais.
+
 ## Alterações desde 0.1.0 — Missão 07 (2026-12-06)
 
 - Consolidado o documento científico final em `docs/research/research_report.md` (21 seções, cinco referências verificadas, hipóteses H1–H3 v1.0 preservadas).

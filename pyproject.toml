@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mineracao-economia-para"
-version = "0.1.0"
-description = "Fundação da pesquisa sobre mineração e economia municipal no Pará"
+version = "1.0.0"
+description = "Pesquisa reproduzível sobre mineração e economia municipal no Pará (2018–2021)"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [

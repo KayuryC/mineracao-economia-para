@@ -95,7 +95,7 @@ python -m mineracao_economia_para.pipeline --stage all
 | `make silver` | `python -m mineracao_economia_para.pipeline --stage silver` |
 | `make gold` | `python -m mineracao_economia_para.pipeline --stage gold` |
 | `make pipeline` | Executa Bronze, Silver e Gold sequencialmente |
-| `make notebook` | `python -m notebook notebooks/` |
+| `make notebook` | `python -m notebook notebooks/municipal_mining_economy.ipynb` |
 
 A verificação emite eventos JSON em stderr. Código 0 indica estrutura válida, 1 indica falha de configuração ou estrutura e 2 indica uso inválido da CLI. Na instalação editável, a raiz é descoberta pelo pacote. Use `--root CAMINHO` para verificar outro checkout. Exporte `PROJECT_LOG_LEVEL` para ajustar o log, conforme `.env.example`.
 
@@ -103,10 +103,12 @@ A verificação emite eventos JSON em stderr. Código 0 indica estrutura válida
 
 Preserve cada arquivo Bronze e sua origem. Registre previamente a hipótese operacional para exclusões, imputações, junções e agregações. Conserve evidências, alternativas e hipóteses refutadas. Na Silver, valide tipos e chaves. Na Gold, declare granularidade e cardinalidade. Consulte o [registro de decisões](docs/decisions/README.md).
 
+Em uma instalação limpa (`make install && make pipeline`), a camada Bronze baixa os arquivos diretamente das fontes oficiais (`CFEM_Arrecadacao_2017_2021.csv` da ANM e `base_de_dados_2010_2021_txt.zip` do IBGE) e valida os checksums SHA-256 de referência (`f954fd91...` e `d83d0d2c...`) registrados em [sources.yaml](config/sources.yaml) e [bronze_manifest.json](data/metadata/bronze_manifest.json). Caso algum órgão publique revisão posterior na origem, o pipeline preserva o novo arquivo sem sobrescrever snapshots existentes e sinaliza a divergência no manifesto (`matches_reference_snapshot: false`). Não publique os arquivos Bronze no Git, pois o CSV da ANM contém `CPF_CNPJ` sem mascaramento (descartado na leitura da Silver).
+
 As dependências diretas são declaradas em `pyproject.toml`. Os dois arquivos de instalação usam a mesma resolução de versões diretas e transitivas em `constraints.txt`. Para instalar apenas a base, use `python -m pip install -r requirements.txt`. Os testes executam localmente com entradas controladas. Dados e artefatos gerados ficam fora do Git. Metadados selecionados e revisados podem ser versionados.
 
-## Próximas etapas e contribuição
+## Situação da entrega (v1.0.0) e escopo
 
-O roteiro passa por desenho científico (01), avaliação de fontes (02), Bronze (03), Silver (04), Gold (05), apresentação (06), documentação (07) e entrega (08). A apresentação preliminar será um notebook descritivo. A divergência sobre dashboards depende de esclarecimento formal do professor. O PO autoriza cada nova missão. Consulte o [roadmap](ROADMAP.md).
+As Missões 00 a 08 estão concluídas (`COMPLETED` no [roadmap](ROADMAP.md)), com a entrega consolidada em [mission_08_report.md](docs/missions/mission_08_report.md). Diante da divergência no enunciado da disciplina sobre o formato final de apresentação (notebook vs dashboard/app), adotou-se o notebook descritivo [municipal_mining_economy.ipynb](notebooks/municipal_mining_economy.ipynb) sem testes estatísticos, modelos preditivos ou dashboards web.
 
-Para desenvolver, leia a [constituição do projeto](AGENTS.md), siga o [guia de contribuição](CONTRIBUTING.md) e execute `make check` antes de propor mudanças.
+Para desenvolver ou revisar, leia a [constituição do projeto](AGENTS.md), siga o [guia de contribuição](CONTRIBUTING.md) e execute `make check` antes de propor mudanças.
