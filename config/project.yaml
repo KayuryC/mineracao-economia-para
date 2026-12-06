@@ -5,3 +5,12 @@ paths:
   gold: data/gold
   metadata: data/metadata
   logs: logs
+research:
+  status: proposed
+  question: Qual é a relação entre a arrecadação da CFEM e os indicadores econômicos dos municípios do Pará entre 2018 e 2021?
+  state: PA
+  first_year: 2018
+  last_year: 2021
+  unit: municipality
+  grain: [municipality_code, year]
+  main_gold_table: municipal_mining_economy
