@@ -22,7 +22,7 @@ def test_installed_cli_from_another_directory(tmp_path):
     assert result.returncode == 0, result.stderr
     event = json.loads(result.stderr)
     assert event["level"] == "INFO"
-    assert "Bronze disponível; Silver e Gold ainda não implementadas" in event["message"]
+    assert "Bronze e Silver disponíveis; Gold ainda não implementada" in event["message"]
 
 
 @pytest.mark.parametrize("missing", ["data/bronze", "config/sources.yaml"])
